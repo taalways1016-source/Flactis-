@@ -1,0 +1,6 @@
+{
+  "name": "FLACTIS",
+  "description": "Fully Local Automated Command & Task Intelligence System — offline-first personal voice-controlled Android assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

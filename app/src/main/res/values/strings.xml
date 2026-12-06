@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FLACTIS</string>
+    <string name="app_full_name">Fully Local Automated Command &amp; Task Intelligence System</string>
+    <string name="app_tagline">Your Voice. Your Phone. Your Rules.</string>
+    <string name="accessibility_service_description">Enables FLACTIS to perform user-initiated voice navigation, browser control, YouTube playback controls, accessible social interactions, and voice typing across apps. No data leaves your device.</string>
+    <string name="notification_listener_description">Allows FLACTIS to read aloud supported notifications from apps you explicitly allow, respecting Privacy Mode and instant mute controls.</string>
+    <string name="voice_service_channel_name">FLACTIS Voice Engine</string>
+    <string name="reminder_channel_name">FLACTIS Reminders &amp; Alarms</string>
+    <string name="overlay_channel_name">FLACTIS Floating Orb</string>
+</resources>
